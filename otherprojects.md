@@ -1,0 +1,9 @@
+# Some other cool open-source ag-related projects
+
+## AgISOStack - bringing ISOBUS implement control to the world of Agriculture  https://agisostack.com/
+
+## AgOpenGPS Tools - various tools related to agOpengps https://github.com/lansalot/AgOpenGPS-Tools
+
+## "A worldwide community of farmers that build and modify our own tools" FarmHack - (https://farmhack.org/tools)
+
+## Gathering for Open Agricultural Technology - https://goatech.org/
