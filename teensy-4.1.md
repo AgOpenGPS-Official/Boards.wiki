@@ -12,7 +12,7 @@ Also, you'll need some long 2mm pitch headers to solder to the board for it to r
 
 **You MUST solder those pins**
 
-![image](https://github.com/farmerbriantee/AgOpenGPS_Boards/assets/9885921/dec7d78d-090b-4921-a137-5947e8dca4bd)
+![image](https://github.com/AgHardware/Boards/assets/9885921/283c63aa-c7fc-4325-a640-6ce265c70b30)
 
 Potential suppliers:
 
@@ -26,7 +26,7 @@ Potential suppliers:
 
 ### Before you go any further, don't plug the Teensy in just yet!
 
-Then, [retrieve the code](https://codeload.github.com/farmerbriantee/AgOpenGPS_Boards/zip/refs/heads/master) and unzip it.
+Then, [retrieve the code](https://github.com/AgHardware/Boards/archive/refs/heads/main.zip) and unzip it.
 
 ### NOTE: it may be version 5.5, 5.7, 5.7.1 whatever is in the support folder. Go with the latest that's there!
 
