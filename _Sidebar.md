@@ -17,7 +17,7 @@
 
 #### Boards - Others
 * [Brians old board](02-Build-Version-2-Steer-Board)
-* [Legacy solutions](https://github.com/farmerbriantee/AgOpenGPS_Boards/tree/master/ArduinoModules)
+* [Legacy solutions](https://github.com/AgHardware/Boards/tree/main/Boards/ArduinoModules)
 * [Enclosures](Enclosures)
 
 #### Implement Boards
