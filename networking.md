@@ -1,7 +1,7 @@
 
 #### Message formats
 
-PGNs are described here: https://github.com/AgHardware/Boards/blob/main/Boards/PGN.md
+PGNs are described here: https://github.com/AgHardware/Boards/blob/main/PGN.md
 
 Based on the PGNs one can create modules for the Steering, GPS, Machine, IMU, etc.
 
