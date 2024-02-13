@@ -28,11 +28,11 @@ The valve flow depends on the tractor size. 150-200HP tractors will likely need 
 https://discourse.agopengps.com/t/hydraulic-valve-assemblies-for-every-tractor-for-every-type-of-hydraulic-system/8011
 
 ## The valve itself:
-![image](https://github.com/farmerbriantee/AgOpenGPS_Boards/assets/3919203/cbea92ef-53d6-4ba7-8c64-e3a7d21c3cbe)
+![image](https://github.com/AgHardware/Boards/assets/9885921/bdbf1121-942f-4c91-bf7d-98d6dff784a7)
 Engineering drawings:
 **OC**
 
-![image](https://github.com/farmerbriantee/AgOpenGPS_Boards/assets/3919203/72dd7882-551d-420b-a619-724853e6d0b5)
+![image](https://github.com/AgHardware/Boards/assets/9885921/018ac8c2-2465-481a-8f51-42889aeed5eb)
 
 Explanation: [Credit goes to Commonrail](https://discourse.agopengps.com/t/hydraulic-valve-assemblies-for-every-tractor-for-every-type-of-hydraulic-system/8011/578?u=bgunics)
 
@@ -45,11 +45,10 @@ Explanation: [Credit goes to Commonrail](https://discourse.agopengps.com/t/hydra
 
 **LS**
 
-![image](https://github.com/farmerbriantee/AgOpenGPS_Boards/assets/3919203/9c32a91c-dcd3-4bda-b02b-03bce3282a58)
-
+![image](https://github.com/AgHardware/Boards/assets/9885921/4ed9787a-88ea-4ae1-927d-84cdc8598395)
 
 Special valve for Fendt:
-![image](https://github.com/farmerbriantee/AgOpenGPS_Boards/assets/3919203/b991fa15-21c5-4eaf-a6cd-1bbcd5eef94f)
+![image](https://github.com/AgHardware/Boards/assets/9885921/ba7ba07c-2550-43c9-b827-23c8ff0f6c6e)
 
 ## Installation
 Electrical connection(s)
@@ -63,15 +62,15 @@ There are 2 kind of "pressure" check valves:
 The one with 2 pins needs to be connected between Ground and Pres/Rem connection. 
 The sensor is a SUCO 166 416 0 31 063 NC
 
-![image](https://github.com/farmerbriantee/AgOpenGPS_Boards/assets/3919203/7efb8027-4baf-4603-9ba0-4bf2b5328c17)
+![image](https://github.com/AgHardware/Boards/assets/9885921/407c9fcf-10e7-4059-b96c-2a5085ae89c3)
 
 The PCB jumpers must be configured as Remote. 
 
-![image](https://github.com/farmerbriantee/AgOpenGPS_Boards/assets/3919203/9cf37cb2-c774-4923-9428-7787c1ae82c3)
+![image](https://github.com/AgHardware/Boards/assets/9885921/4ec669b7-f63b-4a76-a4b8-a60641b52426)
 
 AgOpenGPS must be configured as "Turn sensor" with value as "1". (it only clicks once)
 
-![image](https://github.com/farmerbriantee/AgOpenGPS_Boards/assets/3919203/36629391-25b1-4533-a39d-a0ca584c7a1d)
+![image](https://github.com/AgHardware/Boards/assets/9885921/a88a438a-6db3-4946-85c8-2a0ccb78e643)
 
 ### Pressure type
 The one with 3 pins uses an AMP Superseal 3pn 1.5 connector and requires 5V from PCB (WAS 5V could be used). 
@@ -81,12 +80,15 @@ The sensor is:
 0 bar - 250 bar 0.5-4.5V
 Ratiometric NPT1/4 AMPSuperseal
 1.5 17-4PH Stainless Steel Cell
-![image](https://github.com/farmerbriantee/AgOpenGPS_Boards/assets/3919203/63ba46c7-9366-4bbb-a1f4-82f36e6c2034)
+
+![image](https://github.com/AgHardware/Boards/assets/9885921/e7c544e5-8a94-4225-b7f6-fef2aa5cfd45)
+
 
 The PCB jumpers must be configured as Pressure. 
 
 AgOpenGPS must be configured as Pressure with value accordingly.(~10% is equivalent as 0bar)
-![image](https://github.com/farmerbriantee/AgOpenGPS_Boards/assets/3919203/fd5e9e2b-bd5a-4092-bdc6-c624af95b1b4)
+
+![image](https://github.com/AgHardware/Boards/assets/9885921/2ae88dcc-2c75-4a73-8e59-67506727f3d4)
 
 pinout is:
  - pin1 -> signal
@@ -102,4 +104,4 @@ pinout is:
 ![image](https://user-images.githubusercontent.com/3919203/230914923-55955d43-eb23-4d5b-8b24-802079a70226.png)
 
 ### Installation of OC valve
-![image](https://github.com/farmerbriantee/AgOpenGPS_Boards/assets/3919203/d0d0daa7-e95e-49b3-bc64-728303ddb322)
+![image](https://github.com/AgHardware/Boards/assets/9885921/7315c9fb-2890-4194-94f9-c60e46234946)
