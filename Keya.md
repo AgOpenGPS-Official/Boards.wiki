@@ -11,19 +11,21 @@ They'll supply with the 3 spoked wheel.
 
 You need to specify when ordering which steering boss you require (and let them know if you require additional ones). Pay attention to the aliexpress link, the "View more" bit will list all the adapter types. NOTE: this list below might be out of date as more models are added, so look for this chart on the aliexpress link!!
 
-![image](https://github.com/farmerbriantee/AgOpenGPS_Boards/assets/9885921/9aec74f7-da24-4508-84b4-9d8fe1250b03)
+![image](https://github.com/AgHardware/Boards/assets/9885921/9e000929-b631-4dd1-b1b3-9665cb1e5438)
 
-![image](https://github.com/farmerbriantee/AgOpenGPS_Boards/assets/9885921/9d2be3b0-48fe-4e11-8d20-3172a352e8e0)
+![image](https://github.com/AgHardware/Boards/assets/9885921/5fcc89db-7a35-47fc-bb73-abc03aabeb16)
 
 Also, there is a newer motor with 12-pin connection but as far as I can see, it doesn't offer much over the 7-pin one at this time, we'll update this document when it's available.
 
 Replacement connectors: https://www.aliexpress.com/item/1005002498869200.html
 
-![image](https://github.com/farmerbriantee/AgOpenGPS_Boards/assets/9885921/6f209f82-9e35-4bca-b79f-99ddb0c9e41c)
+![image](https://github.com/AgHardware/Boards/assets/9885921/88f86d0c-a8b0-4107-b5f6-7fd2fe30ac96)
 
 Connections:
-![image](https://github.com/farmerbriantee/AgOpenGPS_Boards/assets/3919203/e306cf92-c7bb-4557-98c5-d70ca5e3541d)
-![image](https://github.com/farmerbriantee/AgOpenGPS_Boards/assets/3919203/e26425b4-02e4-4fb4-8e3b-83f05a84eef9)
+
+![image](https://github.com/AgHardware/Boards/assets/9885921/dc7cf100-681c-48cd-af5f-a45423ea500d)
+
+![image](https://github.com/AgHardware/Boards/assets/9885921/5236e1d7-6b0c-4b97-8d8d-6530fe4e86c8)
 
 You’ll be powering 12V to pin 1, and GND to pin2 - and don’t power this through the AOG board! Put it on its own supply with a big huge “OFF!” switch for safety.
 
