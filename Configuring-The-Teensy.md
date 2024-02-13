@@ -12,7 +12,7 @@ Go [here](https://github.com/lansalot/AOGTeensyFlasher/releases) and check out t
 ## Uploading the code (the next-easiest way)
 
 Download the hex file (this is the compiled software) and the program to load it to the Teensy, from the repository:
-https://github.com/farmerbriantee/AgOpenGPS_Boards/tree/master/TeensyModules/V4.1/Firmware
+https://github.com/AgHardware/Boards/tree/main/Boards/TeensyModules/AIO%20Micro%20v4/Firmware
 
 ![image](https://github.com/AgHardware/Boards/assets/9885921/5c892554-5410-4f25-9a32-9b318344081c)
 
