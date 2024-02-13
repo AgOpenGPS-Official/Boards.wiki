@@ -23,7 +23,7 @@ Variant - ZED-F9P (absolutely NOT F9R!!)\
 RF connector - SMA\
 Form Factor- Through hole
 
-If you want to use it standalone or with an rtkbase, here's a breakout board - then USB should recognize it: https://github.com/AgHardware/Boards/tree/main/Boards/Ublox%20F9P/BuckWheat%20Micro%20breakout
+If you want to use it standalone or with an rtkbase, here's a breakout board - then USB should recognize it: https://github.com/AgHardware/Boards/tree/main/Ublox%20F9P/BuckWheat%20Micro%20breakout
 
 ## XBee module pinout
 ![image](https://github.com/AgHardware/Boards/assets/9885921/b9cac707-753e-42b3-bc7d-a18037f9b7dd)
