@@ -77,6 +77,6 @@ Alternatively you can do View -> Messages View and SAVE IT! This will be the F9P
 
 For single board you'll all set. For Dual board: power the board down, disconnect USB and put the other one in, reconnect USB, power up the board.
 
-Follow the same procedure and this time for Right receiver pick [1.13 DualAntennaPosition_GGA VTG RTCM-Right.txt](https://raw.githubusercontent.com/farmerbriantee/AgOpenGPS_Boards/master/Ublox%20F9P/1.13%20DualAntennaPosition_GGA%20VTG%20RTCM-Right.txt) This will be the F9P going in the right-hand socket.
+Follow the same procedure and this time for Right receiver pick [1.13 DualAntennaPosition_GGA VTG RTCM-Right.txt](https://raw.githubusercontent.com/AgHardware/Boards/main/Boards/Ublox%20F9P/1.13%20DualAntennaPosition_GGA%20VTG%20RTCM-Right.txt) This will be the F9P going in the right-hand socket.
 
 As above, save.
