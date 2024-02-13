@@ -15,7 +15,7 @@ This is how it looks on the tail - you will need
 - pin 4 (signal/output) going to Ampseal pin 2 (5V High)
 - pin 1 (GND) going to Ampseal pin 4 (GND)
 
-![image](https://github.com/farmerbriantee/AgOpenGPS_Boards/assets/3919203/78852c78-227b-4f25-90d7-affa002e6a3c)
+![image](https://github.com/AgHardware/Boards/assets/9885921/92ca5ace-1a9e-49c3-9f4b-1b0a4d023f7d)
 
 Good video explaining the LR WAS here: https://www.youtube.com/watch?v=4GPAt9eeeNA
 
@@ -27,17 +27,19 @@ https://discourse.agopengps.com/t/wheel-angle-sensor-installation-examples-lots-
 
 Also, there's a handy STL you can print that your LR sensor will just slip into here: https://github.com/lansalot/AgOpenGPS-Tools/blob/main/STLs/LandRoverWASHolder.stl
 
-![image](https://github.com/farmerbriantee/AgOpenGPS_Boards/assets/9885921/6766d1cb-34cd-423f-adde-4df4e50f6607)
+![image](https://github.com/AgHardware/Boards/assets/9885921/df32814e-5a5e-47f9-a336-ebf94fa7afcf)
 
 (Please advise who made this, so credit can be given - it was found months ago and no idea who made it. Likewise, if you would prefer it removed, please let anyone in the Telegram chat know)
 
 ## Linear sensor:
 https://a.aliexpress.com/_EzWvmn1
-![image](https://github.com/farmerbriantee/AgOpenGPS_Boards/assets/3919203/e1509b89-e71f-426f-9d0e-556f9b578f44)
+
+![image](https://github.com/AgHardware/Boards/assets/9885921/bdb8d620-b75e-4284-aab5-df0f1a325d7e)
 
 ## Kyocera AVX
 9168000010
-![image](https://github.com/farmerbriantee/AgOpenGPS_Boards/assets/3919203/d0ce9182-673e-406d-b8ce-c4a50f0afa67)
+
+![image](https://github.com/AgHardware/Boards/assets/9885921/e66fd285-83f2-46fa-90c0-6ddd966d0515)
 
 * https://eu.mouser.com/ProductDetail/KYOCERA-AVX/9168000010
 
@@ -51,7 +53,9 @@ This is how it looks on the tail - you will need
 
 ## Kyocera AVX with arm
 9197000010
-![image](https://github.com/farmerbriantee/AgOpenGPS_Boards/assets/3919203/7378e4bb-80ae-481f-916d-dbc7a145dc0d)
+
+![image](https://github.com/AgHardware/Boards/assets/9885921/755351f9-e3b8-409b-97b8-a8addaf8d791)
+
 - pin 5 (5V) going to Ampseal Pin 1 (5V WAS)
 - pin 4 (signal/output) going to Ampseal pin 2 (5V High)
 - pin 1 (GND) going to Ampseal pin 4 (GND)
@@ -62,9 +66,9 @@ https://www.conrad.com/en/p/kyocera-avx-hall-effect-sensor-9197000010-4-75-5-25-
 
 John Deere sensor (can be used on anything ofc, and probably costs extra coz the JD tax). Note however, that these sensors are spring-loaded, which will take up any slack and are thus a good option. If you search for A-RE575331 or I-RE575331, you'll find it cheaper.
 
-![image](https://github.com/farmerbriantee/AgOpenGPS_Boards/assets/9885921/29b245fc-f0b2-4451-849a-9eb10b5409ea)
+![image](https://github.com/AgHardware/Boards/assets/9885921/40eff84e-465b-4d5e-b7d8-1f69c96cecb3)
 
-![image](https://github.com/farmerbriantee/AgOpenGPS_Boards/assets/9885921/7d42b557-6c64-467e-a46f-695fb207778a)
+![image](https://github.com/AgHardware/Boards/assets/9885921/cd088690-2f8d-4e47-afdd-d99b04fcc35c)
 
 Its a Sensata BEI 9360, Deere RE575331, A&I A-RE575331.
 
@@ -76,4 +80,4 @@ The 6 pin Metripack that it uses is the same as used by GM for LS1 and LS6 engin
 
 If you give the auto parts store (or amazon, rock auto, etc) any of these numbers they should be able to come up with a pigtail. 12085247, 12101880, 12167121, 556
 
-![image](https://github.com/farmerbriantee/AgOpenGPS_Boards/assets/9885921/96f85e56-70ac-44f1-8253-09ad9a08f932)
+![image](https://github.com/AgHardware/Boards/assets/9885921/1076ef77-bf9a-46cb-b8f3-66eea2d4c0af)
