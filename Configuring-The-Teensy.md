@@ -5,7 +5,7 @@
 
 Go [here](https://github.com/lansalot/AOGTeensyFlasher/releases) and check out this AOG Teensy flashing tool, that will provide the firmware and everything for you. All you should have to do is click two buttons. It provides a simple way to pick and choose firmwares for you, and could save you having to look through folders for the correct one for your use case.
 
-![image](https://github.com/farmerbriantee/AgOpenGPS_Boards/assets/9885921/c2d80829-b7a9-4732-9ebf-136fe0c9dcb3)
+![image](https://github.com/AgHardware/Boards/assets/9885921/2d2389a0-9683-43f6-828e-4ac6f3737f8b)
 
 ***
 
@@ -14,19 +14,19 @@ Go [here](https://github.com/lansalot/AOGTeensyFlasher/releases) and check out t
 Download the hex file (this is the compiled software) and the program to load it to the Teensy, from the repository:
 https://github.com/farmerbriantee/AgOpenGPS_Boards/tree/master/TeensyModules/V4.1/Firmware
 
-![image](https://github.com/farmerbriantee/AgOpenGPS_Boards/assets/9885921/2381a641-8707-470a-8ac3-69b7b62203c9)
+![image](https://github.com/AgHardware/Boards/assets/9885921/5c892554-5410-4f25-9a32-9b318344081c)
 
 Run the TeensyLoader app:
 
-![image](https://github.com/farmerbriantee/AgOpenGPS_Boards/assets/9885921/3259eed2-1ea7-468f-8c13-7303168a6dbb)
+![image](https://github.com/AgHardware/Boards/assets/9885921/d3c70a15-712f-4f37-b6f8-fd4d873ee2f2)
 
 and then select File, Open Hex, and open the hex file you downloaded.
 
-![image](https://github.com/farmerbriantee/AgOpenGPS_Boards/assets/9885921/1adc25a6-7a47-4a35-a843-353673e4ff01)
+![image](https://github.com/AgHardware/Boards/assets/9885921/fa8452de-d900-4def-aa89-352c5e9908c7)
 
 Now would be a great time to plug the Teensy in - if this is the first time this Teensy has been connected, it might well install some drivers, so give it a moment to settle. When all is calm, press the green button to flash it. You might have to press the white button on the Teensy too if nothing happens, to allow the Teensy to pull the image down (generally, you only have to do this the first time you flash it tho).
 
-![image](https://github.com/farmerbriantee/AgOpenGPS_Boards/assets/9885921/99993e79-1610-4f27-a240-44177fd2ce1c)
+![image](https://github.com/AgHardware/Boards/assets/9885921/9aa4d8cb-4299-46d4-87db-62a30ad1e273)
 
 Takes just a moment, then you're done!
 
@@ -35,7 +35,7 @@ Takes just a moment, then you're done!
 
 ### But, some people like a challenge, so here's the hard way - and before you go any further, don't plug the Teensy in just yet!
 
-[Retrieve the code](https://codeload.github.com/farmerbriantee/AgOpenGPS_Boards/zip/refs/heads/master) and unzip it.
+[Retrieve the code](https://github.com/AgHardware/Boards/archive/refs/heads/main.zip) and unzip it.
 
 ### NOTE: it may be version 5.5, 5.7, 5.7.1 whatever is in the support folder. Go with the latest that's there!
 
