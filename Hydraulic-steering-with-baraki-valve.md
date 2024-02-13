@@ -105,3 +105,6 @@ pinout is:
 
 ### Installation of OC valve
 ![image](https://github.com/AgHardware/Boards/assets/9885921/7315c9fb-2890-4194-94f9-c60e46234946)
+
+# Installation example
+Marek (maker of baraki valve) has a great set of pictures [here](https://photos.app.goo.gl/pQFi3ziAcnyhWgAR8) for installation on a Massey 5445
