@@ -33,8 +33,8 @@ Make sure the v2 AIO board has extra traces as this can easily eat 5-7 amperes a
 
 https://www.aliexpress.com/item/1005001644698564.html
 5.2 :1 ratio 12V 950RPM
-![image](https://github.com/farmerbriantee/AgOpenGPS_Boards/assets/3919203/f9153615-3dd0-43ab-b0a7-be6400c94fe0)
 
+![image](https://github.com/AgHardware/Boards/assets/9885921/833efd67-4eff-41c7-809b-ca3fde9df40d)
 
 ## Others
 We've seen all kind of 12V motors being used from drills to Opel Corsa C electric servo. Choice is yours.
@@ -50,14 +50,14 @@ STL for the MFA motors small gear: (don't use PLA for it go with PETG or TPU)
 https://discourse.agopengps.com/t/universal-fit-gear-system-with-quick-tach-motor-holder/6579/269 
 
 If you prefer steel then check out bricbric -s design here: https://cults3d.com/en/users/entropiemaximun/creations 
-![image](https://github.com/farmerbriantee/AgOpenGPS_Boards/assets/3919203/72116f15-5dc1-45ce-92cf-0fb1be4d84c2)
+![image](https://github.com/AgHardware/Boards/assets/9885921/37a8b9c3-069c-4d68-a998-9f63b5121b6c)
 
 * If you don't have a bender: https://cults3d.com/en/3d-model/tool/universal-clutch
 * If you have a bender: https://cults3d.com/en/3d-model/tool/universal-clutch-v2-bending-steel
 Forum post: https://discourse.agopengps.com/t/small-teeth-and-friction-universal-mecanism/9669
 
 There's a useful MF 76-77 mount here: https://www.thingiverse.com/thing:5427025
-![image](https://github.com/farmerbriantee/AgOpenGPS_Boards/assets/9885921/683e7fa1-37a1-4395-909b-b10b8b2377ee)
+![image](https://github.com/AgHardware/Boards/assets/9885921/2a0982e8-ba01-4e1e-9855-b713b051d9ff)
 
 # Wiring the motor
 Use at least 0.75mm2 wires. You'll have a hard time putting a 1.5mm2 into the Ampseal connector. So likely 1mm2 is good enough.
