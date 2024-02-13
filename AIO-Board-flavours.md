@@ -6,7 +6,7 @@ AgOpenGPS boards come in two flavours - Standard or Micro. Functionally, they ar
 V4.x is essentially the same board as v2.5x just improved.
 V4 has stronger traces more LED-s for easier debugging and should be more bulletproof.
 
-You can get the board designs from [here](https://github.com/AgHardware/Boards/tree/main/Boards/TeensyModules)
+You can get the board designs from [here](https://github.com/AgHardware/Boards/tree/main/TeensyModules)
 And you can find the discourse threads here:
 * V2.x: https://discourse.agopengps.com/t/all-in-one-pcb/10444
 * v4 micro: https://discourse.agopengps.com/t/v4-all-in-one-pcb/12313
