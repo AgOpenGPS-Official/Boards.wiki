@@ -1,5 +1,12 @@
 # Configuring the Ardusimple F9P (a.k.a U-Blox Zed f9p GPS Receiver) ZED-F9P
 
+**Make life easy by using the AOG-Config-O-Matic! Get it here!**
+**https://github.com/lansalot/AOGConfigOMatic/releases**
+
+***
+
+## But if you want to do it the hard way (or if the above way fails..)
+
 Common mistakes that you can avoid:
 * **Always use 460,000 baud rate.**
 * **Always Save Config.**
