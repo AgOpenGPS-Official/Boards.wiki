@@ -49,6 +49,8 @@
 ## [Networking](networking)
 * [Ethernet Setup](https://github.com/farmerbriantee/AgOpenGPS/wiki/05.-Ethernet-Setup)
 
+### [Video Guides](videoguides)
+
 ### 🤩 [AgOpenGPS - a guide for machine-users](https://github.com/farmerbriantee/AgOpenGPS/wiki/04.-AgOpenGPS-Orientation)
 
 ### 🚜 [The Manual](TheManual)
