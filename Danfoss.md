@@ -26,5 +26,5 @@ Sample Danfoss plug guide, but check with your module!!
 
 ![image](https://github.com/AgHardware/Boards/assets/9885921/cbde0fc3-4590-4c7e-8991-0f065673f266)
 
-
+![image](https://github.com/AgHardware/Boards/assets/9885921/32c566ba-3bbd-4e9e-a87e-0e74f699f262)
 
