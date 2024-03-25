@@ -1,0 +1,18 @@
+# Here's a list of suppliers of full systems
+
+## Note that these are self-submitted and are not "official AOG" in any way. All vendors here do have a good reputation within the AOG community however.
+
+----
+
+### Europe:
+
+Netherlands: https://raycorp.nl/Webshop
+
+Austria: https://www.autosteer.cc/
+
+Poland: https://navisklep.pl/  
+
+----
+
+### UK
+### http://www.diyfarmtech.ca/
