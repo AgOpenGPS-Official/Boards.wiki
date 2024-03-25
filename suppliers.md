@@ -12,7 +12,4 @@ Austria: https://www.autosteer.cc/
 
 Poland: https://navisklep.pl/  
 
-----
-
-### UK
-### http://www.diyfarmtech.ca/
+UK: http://www.diyfarmtech.ca/
