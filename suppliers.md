@@ -1,4 +1,4 @@
-# Here's a list of suppliers of full systems
+# Suppliers of full systems
 
 ## Note that these are self-submitted and are not "official AOG" in any way. All vendors here do have a good reputation within the AOG community however.
 
