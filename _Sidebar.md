@@ -46,6 +46,8 @@
 * [Configuring the Teensy](configuring-the-teensy)
 * [Configuring your tablet](configuring-your-tablet)
 
+### [Suppliers of full systems](suppliers)
+
 ## [Networking](networking)
 * [Ethernet Setup](https://github.com/farmerbriantee/AgOpenGPS/wiki/05.-Ethernet-Setup)
 
