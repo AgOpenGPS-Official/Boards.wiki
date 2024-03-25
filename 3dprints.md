@@ -4,6 +4,9 @@
 
 ![image](https://github.com/AgHardware/Boards/assets/9885921/cb01844c-dcb0-4109-a5cd-500bc31210a6)
 
+----
 
+[3D printable RQH100030 holder](https://discourse.agopengps.com/t/3d-printable-rqh100030-holder/15966)
 
+![image](https://github.com/AgHardware/Boards/assets/9885921/901ea360-916c-4b99-a7cb-5f63dd792df0)
 
