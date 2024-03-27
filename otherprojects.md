@@ -7,3 +7,5 @@
 ## "A worldwide community of farmers that build and modify our own tools" FarmHack - (https://farmhack.org/tools)
 
 ## Gathering for Open Agricultural Technology - https://goatech.org/
+
+## Controlling a BogBalle spreader - https://github.com/charlesquick/AOG-Bogballe-Bridge
