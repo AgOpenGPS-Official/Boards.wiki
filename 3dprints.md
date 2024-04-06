@@ -10,3 +10,6 @@
 
 ![image](https://github.com/AgHardware/Boards/assets/9885921/901ea360-916c-4b99-a7cb-5f63dd792df0)
 
+---
+[Various Ardusimple RTK mounts](https://www.printables.com/@ConradStenfte_621141/models)
+![image](https://github.com/AgHardware/Boards/assets/9885921/b514cb7f-6bb1-4c0f-bb9a-c06e51de7663)
