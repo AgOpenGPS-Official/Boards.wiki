@@ -10,6 +10,8 @@ Netherlands: https://raycorp.nl/Webshop
 
 Austria: https://www.autosteer.cc/
 
+Hungary: https://agopen.shop/
+
 Poland: https://navisklep.pl/  
 
 UK: http://www.diyfarmtech.ca/
