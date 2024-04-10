@@ -5,7 +5,8 @@ https://discourse.agopengps.com/t/keya-canbus-motor-great-success-many-happy-etc
 
 https://youtu.be/ANboPyvSWBE
 
-To order, the official link for the latest version of the steering wheel - direct from Keya themselves - is [here](https://www.aliexpress.com/item/1005006056791510.html).
+To order, the official link for the latest version of the steering wheel - direct from Keya themselves - is [here](
+https://www.aliexpress.com/item/1005006800593966.html).
 If you're in Europe you might want to check [navisklep.pl](https://navisklep.pl/p/silnik-kierownica-keya/)
 They'll supply with the 3 spoked wheel.
 
@@ -34,3 +35,20 @@ Pin 6 (CANH) goes to pin 16 on ampseal and pin 7 (CANL) goes to pin 17.
 You’ll need a modified firmware and while the hope is that this eventually goes to mainstream, at the moment it’s still considered as in-testing, so I haven’t submitted a PR to the main branch as yet.
 
 You can find my modified firmware [here](https://github.com/lansalot/AgOpenGPS_Boards/blob/Keya/TeensyModules/V4.1/Firmware/AOG-Keya-CANBUS.hex) but make life easier by using [AOG-Config-O-Matic!](https://github.com/lansalot/AOGConfigOMatic/releases)
+
+
+# Known fittings
+
+## Note - you should ALWAYS measure the diameter and count the splines yourself. This is for reference only.
+
+|Type|Tractor|
+|-------|-------|
+|A|Case 5150<br>Deutz Agrofarm<br>John Deere 7x30, 6x30, 6300, 8300<br>Landini 6-115H<br>NH T5.120|
+|B||
+|D|Deutz 5110 TTV<br>Fendt 718 SCR, Favorit 511C|
+|F||
+|K||
+|N|Case MX110<br>Claas Axion<br>Fendt 936<br>Massey Ferguson 5413|
+|NH40|NH T5050
+|T|Kubota B3400|
+|W||
