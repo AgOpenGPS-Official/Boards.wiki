@@ -10,6 +10,25 @@ https://www.aliexpress.com/item/1005006800593966.html).
 If you're in Europe you might want to check [navisklep.pl](https://navisklep.pl/p/silnik-kierownica-keya/)
 They'll supply with the 3 spoked wheel.
 
+## Links
+
+The full kit: https://www.aliexpress.com/item/1005006800593966.html
+
+### Additional parts
+
+Just a steering wheel, no motor: https://www.aliexpress.com/item/1005006723020417.html
+
+Adapter type A: https://www.aliexpress.com/item/1005006590788935.html
+
+Adapter type D: https://www.aliexpress.com/item/1005006590913968.html
+
+Adapter type F: https://www.aliexpress.com/item/1005006591675066.html
+
+Adapter type N: https://www.aliexpress.com/item/1005006591480010.html
+
+Adapter type NH40: https://www.aliexpress.com/item/1005006591353337.html
+
+
 You need to specify when ordering which steering boss you require (and let them know if you require additional ones). Pay attention to the aliexpress link, the "View more" bit will list all the adapter types. NOTE: this list below might be out of date as more models are added, so look for this chart on the aliexpress link!!
 
 ![image](https://github.com/AgHardware/Boards/assets/9885921/9e000929-b631-4dd1-b1b3-9665cb1e5438)
