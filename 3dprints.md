@@ -13,3 +13,8 @@
 ---
 [Various Ardusimple RTK mounts](https://www.printables.com/@ConradStenfte_621141/models)
 ![image](https://github.com/AgHardware/Boards/assets/9885921/b514cb7f-6bb1-4c0f-bb9a-c06e51de7663)
+
+---
+
+[RPI4 and Sparkfun F9P case](https://makerworld.com/en/models/435284#profileId-340284)
+![image](https://github.com/AgHardware/Boards/assets/9885921/f642fd08-b0ab-4aef-8f04-ca049f85f787)
