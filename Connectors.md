@@ -14,8 +14,8 @@ There's also a handy list of potentially-printable connectors [here](Connector-A
 |![image](https://github.com/AgHardware/Boards/assets/9885921/be0d4744-ebe6-4135-a500-e0d542f2acee)|Part Number: TE Connectivity 344273-1<br>Typical usage: Case/NH WAS<br>https://www.aliexpress.com/item/10000352442786.html|
 |**4-pin**||
 |**6-pin**||
-|![image](https://github.com/AgHardware/Boards/assets/9885921/d1c305e7-f642-4237-b40e-574f7813d9a5)|Part Number: TE Connectivity 1-967241-1<br>Typical usage: Claas ATP 009 steering modules<br>https://www.te.com/usa-en/product-1-967241-1.html|
-|![image](https://github.com/AgHardware/Boards/assets/9885921/7262cb5a-cb96-4194-b915-b3eb1c37152d)|Part Number: TE Connectivity 1-954426-1<br>Typical usage: Claas ATP 009 steering modules<br>https://www.te.com/usa-en/product-1-965426-1.html|
+|![image](https://github.com/AgHardware/Boards/assets/9885921/d1c305e7-f642-4237-b40e-574f7813d9a5)|Part Number: TE Connectivity 1-967241-1<br>Typical usage: Claas ATP 009 steering modules<br>https://www.te.com/usa-en/product-1-967241-1.html<br>Pins https://www.digikey.co.uk/en/products/detail/te-connectivity-amp-connectors/927770-1/2054472|
+|![image](https://github.com/AgHardware/Boards/assets/9885921/7262cb5a-cb96-4194-b915-b3eb1c37152d)|Part Number: TE Connectivity 1-954426-1<br>Typical usage: Claas ATP 009 steering modules<br>https://www.te.com/usa-en/product-1-965426-1.html<br>Pins https://www.digikey.co.uk/en/products/detail/te-connectivity-amp-connectors/1-963749-1/4021582?s=N4IgTCBcDaIIwFoCcA2AzAdgCxIXEAugL5A|
 |**7-pin**||
 |![image](https://github.com/AgHardware/Boards/assets/9885921/719f6dc3-69a5-4101-94e9-f25b632393af)|Part Number: Amphenol CO16<br>Typical usage: 3pt-linkage sensor<br>https://www.aliexpress.com/item/1005004315200768.html?gatewayAdapt=Msite2Pc<br>See also: https://discourse.agopengps.com/t/massey-ferguson-7700-autosteer-ready/7001<br>
 |**9-pin**||
