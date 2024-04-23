@@ -48,6 +48,8 @@
 
 ### [Suppliers of full systems](suppliers)
 
+### SCAMMERS
+
 ## [Networking](networking)
 * [Ethernet Setup](https://github.com/farmerbriantee/AgOpenGPS/wiki/05.-Ethernet-Setup)
 
