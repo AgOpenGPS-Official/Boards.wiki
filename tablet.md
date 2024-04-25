@@ -36,6 +36,7 @@ These are the ones tested and working:
 
 ## Tablet Holder
  * RAM mount
+   * https://www.ram-mount.co.uk/products/ram-hol-tab25u
  * From the music shop:
    * Konig & Meyer 19790
    * Stable TC-3 Multi
