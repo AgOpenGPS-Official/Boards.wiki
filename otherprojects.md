@@ -9,3 +9,5 @@
 ## Gathering for Open Agricultural Technology - https://goatech.org/
 
 ## Controlling a BogBalle spreader - https://github.com/charlesquick/AOG-Bogballe-Bridge
+
+## Awesome "tractor simulator" that works with AOG! https://github.com/GNSS-Stylist/AgOpenGPSSimPoC
