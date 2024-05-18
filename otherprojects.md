@@ -13,3 +13,5 @@
 ## Awesome "tractor simulator" that works with AOG! https://github.com/GNSS-Stylist/AgOpenGPSSimPoC
 
 ## Want to run your own RTK base station on a Raspberry pi? https://github.com/Stefal/rtkbase
+
+## Open Weed Locator https://github.com/geezacoleman/OpenWeedLocator
