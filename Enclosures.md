@@ -14,6 +14,8 @@ https://discourse.agopengps.com/t/all-in-one-pcb/10444/5
 
 ***
 
+Alternative low-profile Micro enclosure
+
 https://cad.onshape.com/documents/2ce126543c19758e3f29edf2/w/d34558ff003526b410ea943b/e/2be4a9e5caed293fb7593442?renderMode=0&uiState=64fddd0654dfbf638e003ad1
 
 ![image](https://user-images.githubusercontent.com/9885921/232034565-45b41ac1-9699-43e6-a93e-af6b0cea5afb.png)
@@ -45,3 +47,8 @@ https://www.printables.com/model/587713-enclosure-for-agopengps-pcbv41std-v3
 https://www.printables.com/model/775428-enclosure-for-agopengps-pcbv4xstd-v4
 ![image](https://github.com/AgHardware/Boards/assets/9885921/e17ffd69-3d32-4346-b5ed-379108130002)
 
+
+
+## Some useful small cases for projects here:
+
+https://www.gainta.com/en/g302mf.html
