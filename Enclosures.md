@@ -47,7 +47,7 @@ https://www.printables.com/model/587713-enclosure-for-agopengps-pcbv41std-v3
 https://www.printables.com/model/775428-enclosure-for-agopengps-pcbv4xstd-v4
 ![image](https://github.com/AgHardware/Boards/assets/9885921/e17ffd69-3d32-4346-b5ed-379108130002)
 
-
+***
 
 ## Some useful small cases for projects here:
 
