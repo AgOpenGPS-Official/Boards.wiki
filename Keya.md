@@ -7,6 +7,11 @@ https://youtu.be/ANboPyvSWBE
 
 To order, the official link for the latest version of the steering wheel - direct from Keya themselves - is [here](
 https://www.aliexpress.com/item/1005006800593966.html).
+
+Keya reference manual: 
+[Keya KY170DD01005-08G v2.4.pdf](https://github.com/AgHardware/Boards/files/15389407/Keya.KY170DD01005-08G.v2.4.pdf)
+
+
 If you're in Europe you might want to check [navisklep.pl](https://navisklep.pl/p/silnik-kierownica-keya/)
 They'll supply with the 3 spoked wheel.
 
