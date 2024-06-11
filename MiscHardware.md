@@ -9,5 +9,12 @@
 
 ### Teltonik TSW010 - industrial 12V switch
 https://wiki.teltonika-networks.com/view/TSW010
+
 ![image](https://github.com/AgHardware/Boards/assets/9885921/645a1e7e-b6ab-4566-b560-d8790a694105)
+
+### Power distributution
+
+https://www.amazon.co.uk/dp/B07GYTZF35
+
+![image](https://github.com/AgHardware/Boards/assets/9885921/f33833fe-a0b8-4089-8803-c40c5c4ebd37)
 
