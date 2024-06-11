@@ -18,3 +18,9 @@ https://www.amazon.co.uk/dp/B07GYTZF35
 
 ![image](https://github.com/AgHardware/Boards/assets/9885921/f33833fe-a0b8-4089-8803-c40c5c4ebd37)
 
+https://www.amazon.co.uk/Kriogor-Motorcycle-Indicator-Headlights-Navigation/dp/B0BVVKJGFR
+
+![image](https://github.com/AgHardware/Boards/assets/9885921/89a8dcf1-1d98-461a-be84-1af49f9ff3cf)
+
+
+
