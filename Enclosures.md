@@ -49,6 +49,12 @@ https://www.printables.com/model/775428-enclosure-for-agopengps-pcbv4xstd-v4
 
 ***
 
+# Enclosure for BNO085, for mounting outside your AIO case
+
+![image](https://github.com/AgHardware/Boards/assets/9885921/3250125e-5a1e-4621-a126-bf8fc734b23d)
+
+https://github.com/lansalot/AgOpenGPS-Tools/tree/main/STLs
+
 ## Some useful small cases for projects here:
 
 https://www.gainta.com/en/g302mf.html
