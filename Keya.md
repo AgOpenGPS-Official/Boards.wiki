@@ -76,7 +76,7 @@ You can find my modified firmware [here](https://github.com/lansalot/AgOpenGPS_B
 |A|Case 5150<br>Case Puma 160<br>Deutz Agrofarm<br>John Deere 7x30, 6x30, 6300, 8300<br>Landini 6-115H<br>NH T5.120|
 |B||
 |D|Deutz 5110 TTV<br>Fendt 718 SCR, Favorit 511C|
-|F||
+|F|Bateman, Sands, Knight sprayers|
 |K||
 |N|Case MX110<br>Claas Axion<br>Fendt 936<br>Massey Ferguson 5413|
 |NH40|NH T5050
