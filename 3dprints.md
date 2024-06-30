@@ -22,7 +22,7 @@
 
 ---
 
-Holder for BNO085 outside AIO board (for mounting separately)
+## Holder for BNO085 outside AIO board (for mounting separately)
 ![image](https://github.com/AgHardware/Boards/assets/9885921/f5eded40-8638-4835-a740-9a0b94b56b2c)
 
 https://github.com/lansalot/AgOpenGPS-Tools/blob/main/STLs/bnorvclid.stl
