@@ -17,4 +17,14 @@
 ---
 
 [RPI4 and Sparkfun F9P case](https://makerworld.com/en/models/435284#profileId-340284)
+
 ![image](https://github.com/AgHardware/Boards/assets/9885921/f642fd08-b0ab-4aef-8f04-ca049f85f787)
+
+---
+
+Holder for BNO085 outside AIO board (for mounting separately)
+![image](https://github.com/AgHardware/Boards/assets/9885921/f5eded40-8638-4835-a740-9a0b94b56b2c)
+
+https://github.com/lansalot/AgOpenGPS-Tools/blob/main/STLs/bnorvclid.stl
+
+https://github.com/lansalot/AgOpenGPS-Tools/blob/main/STLs/bnorvcbase.stl
