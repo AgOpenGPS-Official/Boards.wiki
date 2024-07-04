@@ -60,6 +60,10 @@ You’ll need a modified firmware and while the hope is that this eventually goe
 
 You can find my modified firmware [here](https://github.com/lansalot/AgOpenGPS_Boards/blob/Keya/TeensyModules/V4.1/Firmware/AOG-Keya-CANBUS.hex) but make life easier by using [AOG-Config-O-Matic!](https://github.com/lansalot/AOGConfigOMatic/releases)
 
+# Motor types
+
+![image](https://github.com/AgHardware/Boards/assets/9885921/4bc353af-a30f-4344-bbc2-98ecb268e0a7)
+
 # Cables
 
 7-pin https://www.aliexpress.com/item/1005007135464376.html
