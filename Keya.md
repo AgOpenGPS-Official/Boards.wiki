@@ -38,7 +38,8 @@ You need to specify when ordering which steering boss you require (and let them 
 
 ![image](https://github.com/AgHardware/Boards/assets/9885921/9e000929-b631-4dd1-b1b3-9665cb1e5438)
 
-![image](https://github.com/AgHardware/Boards/assets/9885921/5fcc89db-7a35-47fc-bb73-abc03aabeb16)
+![image](https://github.com/user-attachments/assets/c9ba058d-3aed-4e68-9a59-9022ea17b8cd)
+
 
 Also, there is a newer motor with 12-pin connection but as far as I can see, it doesn't offer much over the 7-pin one at this time, we'll update this document when it's available.
 
