@@ -24,7 +24,7 @@ Models to STAY AWAY FROM
 
 ## Charger for the tablet:
 Most tablets that come with USB-C require charging from 20V and require a 45-65W charger. As most of us has 12V only in the cab finding a charger can be tricky.
-These are the ones tested and working:
+These are the ones tested and working with Panasonic, *tho note that you can run Panasonic direct from battery, no need for charger* :
 * ![image](https://user-images.githubusercontent.com/3919203/230923121-22670add-6ad3-4a60-9605-c304d6ef1b5a.png)
  [https://www.aliexpress.com/item/1005004993549400.html](https://www.aliexpress.com/item/1005004993549400.html) 
 * ![image](https://user-images.githubusercontent.com/3919203/230923415-b4d5102b-8f4c-4614-98dd-75bdd36777ea.png)
