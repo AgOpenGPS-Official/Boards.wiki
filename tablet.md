@@ -37,6 +37,7 @@ These are the ones tested and working with Panasonic, *tho note that you can run
 ## Tablet Holder
  * RAM mount
    * https://www.ram-mount.co.uk/products/ram-hol-tab25u
+   * and add these cups: https://www.ram-mount.co.uk/products/ram-hol-tab19-cupsu
  * From the music shop:
    * Konig & Meyer 19790
    * Stable TC-3 Multi
