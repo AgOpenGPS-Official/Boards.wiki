@@ -1,6 +1,6 @@
 # Choosing an antenna
 
-While Ardusimple offer such things as "calibrated" antennas for survey, you don't really need them. You have a choice to go either single, single with an IMU (we'll explain that later) or dual - and these antennas will work just fine.
+While Ardusimple offer such things as "calibrated" antennas for survey, you don't really need them. You have a choice to go either single or dual antenna - and the below antennas will work just fine.
 
 ![image (2)](https://user-images.githubusercontent.com/9885921/213874146-f8f6dbf1-835e-47d6-b430-83c56819cf17.png)
 
