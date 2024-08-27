@@ -81,3 +81,8 @@ The 6 pin Metripack that it uses is the same as used by GM for LS1 and LS6 engin
 If you give the auto parts store (or amazon, rock auto, etc) any of these numbers they should be able to come up with a pigtail. 12085247, 12101880, 12167121, 556
 
 ![image](https://github.com/AgHardware/Boards/assets/9885921/1076ef77-bf9a-46cb-b8f3-66eea2d4c0af)
+
+
+These are a great option for combine harvesters, easily hidden under or behind the ram where there's usually plenty of space
+
+![image](https://github.com/user-attachments/assets/4dcdfb79-1adc-4036-a835-c06a94f2f1c3)
