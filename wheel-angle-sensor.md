@@ -89,5 +89,3 @@ These are a great option for combine harvesters, easily hidden under or behind t
 ## Available in different lengths, so make sure they match at least the amount of exposed steering ram when you're at full lock, or you'll rip it out the end
 
 ![image](https://github.com/user-attachments/assets/4dcdfb79-1adc-4036-a835-c06a94f2f1c3)
-
-https://www.amazon.co.uk/Injection-Electronic-Displacement-Industry-Measuring/dp/B08PKZPWHW
