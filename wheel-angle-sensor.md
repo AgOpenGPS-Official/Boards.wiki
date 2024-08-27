@@ -82,8 +82,11 @@ If you give the auto parts store (or amazon, rock auto, etc) any of these number
 
 ![image](https://github.com/AgHardware/Boards/assets/9885921/1076ef77-bf9a-46cb-b8f3-66eea2d4c0af)
 
+----
 
 These are a great option for combine harvesters, easily hidden under or behind the ram where there's usually plenty of space
+
+## Available in different lengths, so make sure they match at least the amount of exposed steering ram when you're at full lock, or you'll rip it out the end
 
 ![image](https://github.com/user-attachments/assets/4dcdfb79-1adc-4036-a835-c06a94f2f1c3)
 
