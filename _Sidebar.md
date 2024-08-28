@@ -39,6 +39,7 @@
 * Steering via [Danfoss](Danfoss)
 * Steering with [Keya CANBUS wheel](Keya)
 * [Connectors](Connectors)
+* [Cabling and Wiring](CablingWiring)
 * [Miscellaneous hardware](MiscHardware)
 
 ### Boards - Configuration
