@@ -22,6 +22,15 @@ https://cad.onshape.com/documents/2ce126543c19758e3f29edf2/w/d34558ff003526b410e
 
 ***
 
+## AOG Micro smaller enclosure
+
+https://www.printables.com/model/555540-agopengps-micro-v41-smaller-enclosure
+
+![image](https://github.com/user-attachments/assets/f76f33b0-3ac4-4bd6-98f4-f861e8b3abb7)
+
+
+***
+
 ## Tony's CANBUS board
 
 https://cad.onshape.com/documents/d3f169edb0b22d9a9912c541/w/56a7125e5876a5077e79faad/e/c9152ff253be9915b658e88c
