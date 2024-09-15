@@ -24,8 +24,7 @@ There's also a handy list of potentially-printable connectors [here](Connector-A
 |![image](https://github.com/AgHardware/Boards/assets/9885921/2abf3303-30d4-48dd-baf9-d66ee4d33550)|Part number: search "J1939 plug"<br>Note, typically green plugs are for 500kbps sockets. Black for 250 or lower. There is a subtle pin difference to the above with regard to the diameter of the top pin.<br>https://mou.sr/45feOk9<br>https://www.te.com/usa-en/product-HD16-9-1939S-P080.html|
 |**16-pin**||
 |![image](https://github.com/AgHardware/Boards/assets/9885921/64091195-3c1e-441d-9c85-d32b15713379)|Part number: Search 1-1964449-1<br>Typical usage: Claas ATP 009 steering modules<br>https://www.te.com/usa-en/product-1-964449-1.html<br>Style is similar to 6-pin above|
-|![image](https://github.com/user-attachments/assets/55baf207-1261-4b28-a0ea-9b4b6355dda7)|Part number: Search 206037-1<br>Typical usage: MF S-Series CANBUS diagnostic socket<br>https://www.mouser.co.uk/ProductDetail/TE-Connectivity/206037-1?qs=mKNKSX85ZJf9q%2FMnuCzRZQ%3D%3D<br>
-Pins https://www.te.com/en/product-66101-4.html|
+|![image](https://github.com/user-attachments/assets/55baf207-1261-4b28-a0ea-9b4b6355dda7)|Part number: Search 206037-1<br>Typical usage: MF S-Series CANBUS diagnostic socket<br>https://www.mouser.co.uk/ProductDetail/TE-Connectivity/206037-1?qs=mKNKSX85ZJf9q%2FMnuCzRZQ%3D%3D<br>Pins https://www.te.com/en/product-66101-4.html|
 |**23-pin**||
 |![image](https://github.com/AgHardware/Boards/assets/9885921/a077a0a0-36af-4f00-a5ac-c0aba445b321)|Part Number Ampseal 776087-1<br>Typical usage: For AgO boards<br>https://www.te.com/usa-en/product-776087-1.html<br>https://www.aliexpress.com/item/10000383252937.html|
 |![image](https://github.com/AgHardware/Boards/assets/9885921/af8c3c85-8f92-40b0-a90c-c3115d19acad)|Pre-wired plugs for same:<br>https://www.aliexpress.com/item/1005002638698250.html<br>https://www.aliexpress.com/item/10000383252937.html|
