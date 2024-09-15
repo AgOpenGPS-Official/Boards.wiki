@@ -28,3 +28,4 @@ Sample Danfoss plug guide, but check with your module!!
 
 ![image](https://github.com/AgHardware/Boards/assets/9885921/32c566ba-3bbd-4e9e-a87e-0e74f699f262)
 
+You can find the 4-pin connector on the [Connectors](https://github.com/AgHardware/Boards/wiki/Connectors) page
