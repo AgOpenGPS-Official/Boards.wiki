@@ -28,3 +28,9 @@
 https://github.com/lansalot/AgOpenGPS-Tools/blob/main/STLs/bnorvclid.stl
 
 https://github.com/lansalot/AgOpenGPS-Tools/blob/main/STLs/bnorvcbase.stl
+
+---
+
+# Some great STLs on the French AOG wiki
+
+https://www.aogwiki.fr/doku.php?id=fichiers_stl
