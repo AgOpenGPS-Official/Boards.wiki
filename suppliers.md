@@ -14,7 +14,7 @@ Hungary: https://agopen.shop/
 
 Poland: https://navisklep.pl/  
 
-UK: http://www.diyfarmtech.ca/
+Canada: http://www.diyfarmtech.ca/
 
 ###
 
