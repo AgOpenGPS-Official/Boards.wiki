@@ -14,7 +14,7 @@ Make sure you get a charger, and you may need to go looking for a 12V charger as
 
 * Panasonic Toughpad CF-D1 (1280x720 - on the limit for screen size)
 * Panasonic Toughpad FZ-G1 (1920x1200)
-* Panasonic Toughbook FZ-G2 (12920,1080, well spec'd usually)
+* Panasonic Toughbook FZ-G2 (1920,1080, well spec'd usually)
 * Panasonic Toughpad FZ-M1 (7" screen, a little small)
 * Dell 5290
 
