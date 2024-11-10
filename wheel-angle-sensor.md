@@ -19,6 +19,16 @@ This is how it looks on the tail - you will need
 
 Good video explaining the LR WAS here: https://www.youtube.com/watch?v=4GPAt9eeeNA
 
+If for any reason your plug is wired incorrectly, you can re-pin it like this (via "P R" on Telegram):
+
+"There is a green lock take a small screwdriver and push it to the side. Now you can pull at the cable and the pin comes out if you did bad crimp you can use the screwdriver for push the pin from the front"
+
+![image](https://github.com/user-attachments/assets/e8be5307-26d1-430d-8149-79c3fc1ee0f7)
+
+
+![image](https://github.com/user-attachments/assets/1a9be837-2ca1-4f32-b37b-18b7f83b646d)
+
+
 Sensor + plug also available on Aliexpress if you have time.
 
 There's a lot of great ideas on how to mount your wheel angle sensor here:
