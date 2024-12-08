@@ -108,3 +108,19 @@ pinout is:
 
 # Installation example
 Marek (maker of baraki valve) has a great set of pictures [here](https://photos.app.goo.gl/pQFi3ziAcnyhWgAR8) for installation on a Massey 5445
+
+# Plugs that are of use
+
+If you have the two-pin plug for left/right solenoids, you can use these (TE part 718-6867)  to connect:
+
+https://uk.rs-online.com/web/p/automotive-connectors/7186867
+
+![image](https://github.com/user-attachments/assets/a45c0b15-0e77-432b-b393-1c7915798630)
+
+If you want to use 3-pin plugs for the lock valves that have the schotky diode built in, use these Molex part S28200TC310R):
+
+![image](https://github.com/user-attachments/assets/354baf18-2bbf-4090-a650-92a374637acd)
+
+https://www.kempstoncontrols.co.uk/S28200TC310R/Molex/sku/457859
+
+
