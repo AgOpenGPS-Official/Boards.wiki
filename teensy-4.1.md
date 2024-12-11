@@ -24,6 +24,13 @@ Potential suppliers:
 
 # Uploading the code
 
+
+-------
+
+# There is a much easier way to do this now, using AOGConfigOMatic. See [this page](https://github.com/AgHardware/Boards/wiki/configuring-the-teensy), then you don't need to do any of the below!
+
+---------
+
 ### Before you go any further, don't plug the Teensy in just yet!
 
 Then, [retrieve the code](https://github.com/AgHardware/Boards/archive/refs/heads/main.zip) and unzip it.
