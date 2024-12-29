@@ -1,5 +1,7 @@
 ## Table of contents
 
+### ["My tractor has X, how to steer it"](kits)
+
 ### [Hardware that's needed](tl-dr-cut-to-the-chase-what-do-i-buy)
 
 #### Boards - All-In-One
