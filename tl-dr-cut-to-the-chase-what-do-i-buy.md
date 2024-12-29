@@ -19,3 +19,5 @@ But where's the fun in that? AOG can steer the machine for you... and all you ne
   * or, see here [how](https://github.com/lansalot/FreeRTK/blob/main/README.md) to build your own for little-money!!
 
 However... did I mention I really recommend you read your way through the "Getting up and running" sections in their entirety? It could help you make more informed decisions, as to why what part is needed, what you can do without etc.
+
+
