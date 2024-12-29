@@ -19,7 +19,13 @@ For this, you will want the CANBUS (aka "Tony's board) PCB. The board is self-as
 
 ## My tractor has a steering valve, but it's not CANBUS. I believe it's a standard PWM-style hydraulic valve
 
+For this, you will want the standard (All-in-one 4.x) [PCB](AIO-Board-flavours). The board can be ordered mostly pre-assembled. You will also need the [Teensy](teensy-4.1), the [F9P (micro or standard, depending on the board)](gps-modules-standard-or-micro), a [Cytron](cytron-motor-driver), a [wheel angle sensor](wheel-angle-sensor) (if you can't use the one on the tractor) and the [BNO085](imu-inertial-measurement-unit)
+
+-----
+
+## My tractor isn't steer-ready, I want to use the Keya steering wheel
+
 For this, you will want the standard (All-in-one 4.x) [PCB](AIO-Board-flavours). The board can be ordered mostly pre-assembled. You will also need the [Teensy](teensy-4.1), the [F9P (micro or standard, depending on the board)](gps-modules-standard-or-micro), a [Cytron](cytron-motor-driver) and the [BNO085](imu-inertial-measurement-unit)
 
-## The PCB
+
 
