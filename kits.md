@@ -4,8 +4,7 @@ You've come to the right place. This short page will give you some suggestions o
 
 
 
-
-## A windows tablet!
+## $${\color{lightgreen}A\ windows\ tablet!}$$
 
 Currently, AOG is only supported under Windows - so go read up on suggested windows tablet models [here](tablet). Having a windows tablet is applicable to all situations.
 
