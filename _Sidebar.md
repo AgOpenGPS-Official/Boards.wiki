@@ -19,7 +19,7 @@
 
 #### Boards - Others
 * [Brians old board](02-Build-Version-2-Steer-Board)
-* [Legacy solutions](https://github.com/AgHardware/Boards/tree/main/ArduinoModules)
+* [Legacy solutions](https://github.com/Agopengps-official/Boards/tree/main/ArduinoModules)
 * [Enclosures](Enclosures)
 
 #### Implement Boards
@@ -54,11 +54,11 @@
 ### [SCAMMERS](SCAMMERS)
 
 ## [Networking](networking)
-* [Ethernet Setup](https://github.com/farmerbriantee/AgOpenGPS/wiki/05.-Ethernet-Setup)
+* [Ethernet Setup](https://github.com/agopengps-official/AgOpenGPS/wiki/05.-Ethernet-Setup)
 
 ### [Video Guides](videoguides)
 
-### 🤩 [AgOpenGPS - a guide for machine-users](https://github.com/farmerbriantee/AgOpenGPS/wiki/04.-AgOpenGPS-Orientation)
+### 🤩 [AgOpenGPS - a guide for machine-users](https://github.com/agopengps-official/AgOpenGPS/wiki/04.-AgOpenGPS-Orientation)
 
 ### 🚜 [The Manual](TheManual)
 
