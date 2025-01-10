@@ -5,7 +5,7 @@
 
 Go [here](https://github.com/lansalot/AOGConfigOMatic/releases) and check out this AOG Teensy flashing tool, that will provide the firmware and everything for you. All you should have to do is click two buttons. It provides a simple way to pick and choose firmwares for you, and could save you having to look through folders for the correct one for your use case.
 
-![image](https://github.com/AgHardware/Boards/assets/9885921/1d8a397b-9668-412e-aed7-d49d8ef4ac7f)
+![image](https://github.com/AgOpenGPS-Official/Boards/assets/9885921/1d8a397b-9668-412e-aed7-d49d8ef4ac7f)
 
 It will also configure the ublox F9P for you, so give it a try!
 
