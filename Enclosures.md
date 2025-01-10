@@ -51,16 +51,16 @@ https://cad.onshape.com/documents/dc3f62615fb1a85d3175d2c0/w/0401663b852958d18d6
 
 https://www.printables.com/model/587713-enclosure-for-agopengps-pcbv41std-v3
 
-![image](https://github.com/AgHardware/Boards/assets/9885921/4762dddb-4d41-47ff-bc60-83d71ec5bc19)
+![image](https://github.com/AgOpenGPS-Official/Boards/assets/9885921/4762dddb-4d41-47ff-bc60-83d71ec5bc19)
 
 https://www.printables.com/model/775428-enclosure-for-agopengps-pcbv4xstd-v4
-![image](https://github.com/AgHardware/Boards/assets/9885921/e17ffd69-3d32-4346-b5ed-379108130002)
+![image](https://github.com/AgOpenGPS-Official/Boards/assets/9885921/e17ffd69-3d32-4346-b5ed-379108130002)
 
 ***
 
 # Enclosure for BNO085, for mounting outside your AIO case
 
-![image](https://github.com/AgHardware/Boards/assets/9885921/3250125e-5a1e-4621-a126-bf8fc734b23d)
+![image](https://github.com/AgOpenGPS-Official/Boards/assets/9885921/3250125e-5a1e-4621-a126-bf8fc734b23d)
 
 https://github.com/lansalot/AgOpenGPS-Tools/tree/main/STLs
 

@@ -12,7 +12,7 @@ Also, you'll need some long 2mm pitch headers to solder to the board for it to r
 
 **You MUST solder those pins**
 
-![image](https://github.com/AgHardware/Boards/assets/9885921/283c63aa-c7fc-4325-a640-6ce265c70b30)
+![image](https://github.com/AgOpenGPS-Official/Boards/assets/9885921/283c63aa-c7fc-4325-a640-6ce265c70b30)
 
 Potential suppliers:
 
@@ -27,13 +27,13 @@ Potential suppliers:
 
 -------
 
-# There is a much easier way to do this now, using AOGConfigOMatic. See [this page](https://github.com/AgHardware/Boards/wiki/configuring-the-teensy), then you don't need to do any of the below!
+# There is a much easier way to do this now, using AOGConfigOMatic. See [this page](https://github.com/AgOpenGPS-Official/Boards/wiki/configuring-the-teensy), then you don't need to do any of the below!
 
 ---------
 
 ### Before you go any further, don't plug the Teensy in just yet!
 
-Then, [retrieve the code](https://github.com/AgHardware/Boards/archive/refs/heads/main.zip) and unzip it.
+Then, [retrieve the code](https://github.com/AgOpenGPS-Official/Boards/archive/refs/heads/main.zip) and unzip it.
 
 ### NOTE: it may be version 5.5, 5.7, 5.7.1 whatever is in the support folder. Go with the latest that's there!
 

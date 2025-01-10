@@ -18,17 +18,17 @@ CommonRail has an excellent resource including the code you need [here](https://
 
 CAN connector pinout:
 
-![image](https://github.com/AgHardware/Boards/assets/9885921/e2718787-7e22-46e1-b001-0434aed6964d)
+![image](https://github.com/AgOpenGPS-Official/Boards/assets/9885921/e2718787-7e22-46e1-b001-0434aed6964d)
 
 Massey Ferguson - steer bus location:
 
-![image](https://github.com/AgHardware/Boards/assets/9885921/8c7b5948-49f5-449b-bf25-640176b7a0e3)
+![image](https://github.com/AgOpenGPS-Official/Boards/assets/9885921/8c7b5948-49f5-449b-bf25-640176b7a0e3)
 
 Fendt (V-Bus is for steering):
 
-![image](https://github.com/AgHardware/Boards/assets/9885921/49bb0fe0-8843-4b39-b728-4ff104e80889)
+![image](https://github.com/AgOpenGPS-Official/Boards/assets/9885921/49bb0fe0-8843-4b39-b728-4ff104e80889)
 
-![image](https://github.com/AgHardware/Boards/assets/9885921/dca6e5a9-9926-459e-b4e0-718439af0a8c)
+![image](https://github.com/AgOpenGPS-Official/Boards/assets/9885921/dca6e5a9-9926-459e-b4e0-718439af0a8c)
 
 
 If you want to learn how to sniff the CANBUS and find out joystick codes etc, watch this: https://youtu.be/O01Fy4dBw6s
