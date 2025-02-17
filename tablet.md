@@ -43,3 +43,7 @@ These are the ones tested and working with Panasonic, *tho note that you can run
    * Stable TC-3 Multi
  * DIY:
    * Cutting board + 3D printed clips :)
+ * 3D Print:
+   * https://cults3d.com/fr/mod%C3%A8le-3d/outil/support-tablette-entropiemaximun
+   * https://www.aogwiki.fr/lib/exe/fetch.php?media=fz-g1.zip
+   * Various: https://www.aogwiki.fr/doku.php?id=fichiers_stl
